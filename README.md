@@ -1,1 +1,1 @@
-# slm-service-catalog-content
+# fabos-slm-service-registry-content
