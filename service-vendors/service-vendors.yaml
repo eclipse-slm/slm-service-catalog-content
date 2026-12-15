@@ -39,3 +39,7 @@
   name: Carl Zeiss
   description: 'Carl Zeiss IMT'
   logoFilename: logo-zeiss.png
+- id: f30cd68c-defb-4582-aa26-60f7aa2c65ec
+  name: Skullware Labs
+  description: 'Skullware Labs (fictitious vendor of the infected demo service, not a real company)'
+  logoFilename: logo-skullware-labs.png
